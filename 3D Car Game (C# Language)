@@ -1,0 +1,11 @@
+This project is a Unity-based racing game system that implements a complete checkpoint and lap tracking mechanism for both player and AI-controlled cars. It ensures fair gameplay by enforcing checkpoint order and tracking race progress accurately.
+
+-Features
+   - Checkpoint-based progression system
+   - ap counting for player and AI cars
+   - Multiple AI opponents with independent lap tracking
+   - Win/Loss detection system
+   - Missed checkpoint detection
+   - Dynamic UI updates (lap counter, win/loss messages)
+   - Race control system (stops all cars when race ends)
+   - Configurable lap selection menu
